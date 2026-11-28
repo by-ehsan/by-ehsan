@@ -2,19 +2,115 @@
     <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" alt="Gmail"  />
 </div>
 
-# 💫 About Me:
-<p>
-Hi, I'm Ehsan! I'm a passionate front-end developer with about a year of self-driven learning, diving into various concepts and technologies. I've honed my skills through hands-on projects and practical exercises, though I know this is just the beginning of my journey in this exciting field. I'm eager to collaborate remotely, bringing my enthusiasm and dedication to grow further while contributing to innovative projects. Open to opportunities—let's create something amazing together!</p>
 
-🔭 I’m currently working on more Learning about Frontend technology <br>👯 I’m looking to collaborate on React.js for more experience <br>🤝 I’m looking for help with<br>🌱 I’m currently learning next and more framework in JS World<br>
+<div align="center">
 
-## 🌐 Socials:
+# be.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ehsan_ghannad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ehsan-ghannad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghannad73@outlook.com)
+# Hey, I'm Ehsan.
 
-# 💻 Tech Stack:
+**Software Engineer & Frontend Developer**
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=mui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white)
+*Engineering experiences, not just interfaces.*
+
+![Profile](https://img.shields.io/badge/by--ehsan-18181B?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 01 / About
+
+I'm a software engineer focused on building scalable,
+maintainable, and user-focused web applications.
+
+My approach combines modern frontend engineering,
+clean architecture, reusable components, and thoughtful
+user experience.
+
+I believe great software is not just about making things
+work — it's about making them work well.
+
+---
+
+## 02 / Technology Stack
+
+### Languages & Frameworks
+
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+### Styling & UI
+
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6)
+![Sass](https://img.shields.io/badge/Sass-18181B?style=for-the-badge&logo=sass&logoColor=CC6699)
+![MUI](https://img.shields.io/badge/Material_UI-18181B?style=for-the-badge&logo=mui&logoColor=007FFF)
+
+### Tools & Infrastructure
+
+![Git](https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker&logoColor=2496ED)
+![VS Code](https://img.shields.io/badge/VS_Code-18181B?style=for-the-badge&logoColor=007ACC)
+
+---
+
+## 03 / Engineering Philosophy
+
+- Architecture before implementation.
+- Maintainability over unnecessary complexity.
+- Reusable and scalable components.
+- Performance and accessibility by design.
+- Clean code and consistent developer experience.
+- Production-oriented development.
+
+---
+
+## 04 / Engineering Focus
+
+| Domain | Focus |
+| :--- | :--- |
+| Frontend Engineering | Scalable web applications |
+| Software Architecture | Modular and maintainable systems |
+| UI Engineering | Reusable components and design systems |
+| Performance | Efficient and responsive experiences |
+| Developer Experience | Consistent development workflows |
+| Code Quality | Clean code, testing, and documentation |
+
+---
+
+## 05 / What's Next
+
+### RealWorld Applications
+
+A planned collection of real-world application
+implementations exploring modern web technologies,
+software architecture, and engineering best practices.
+
+The goal is to go beyond basic tutorials and focus on:
+
+- Scalable project architecture
+- Authentication and authorization
+- State management
+- API integration
+- Error handling
+- Testing and documentation
+- Deployment workflows
+
+**Status:** Planned
+
+---
+
+<div align="center">
+
+*Good software is built with intention.*
+
+**by-ehsan**
+
+</div>
+
 
 # 📊 GitHub Stats:
 
