@@ -5,8 +5,6 @@
 
 <div align="center">
 
-# be.
-
 # Hey, I'm Ehsan.
 
 **Software Engineer & Frontend Developer**
