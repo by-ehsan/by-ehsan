@@ -1,7 +1,7 @@
-<div id=cover >
-    <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" alt="Gmail"  />
-</div>
 
+<div id="cover" align="center">
+    <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" alt="Animated profile banner" />
+</div>
 
 <div align="center">
 
@@ -26,6 +26,10 @@ My approach combines modern frontend engineering,
 clean architecture, reusable components, and thoughtful
 user experience.
 
+I'm also focused on transforming AI-generated code
+into structured, reliable, maintainable, and
+production-ready software.
+
 I believe great software is not just about making things
 work — it's about making them work well.
 
@@ -45,6 +49,7 @@ work — it's about making them work well.
 ![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6)
 ![Sass](https://img.shields.io/badge/Sass-18181B?style=for-the-badge&logo=sass&logoColor=CC6699)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 ![MUI](https://img.shields.io/badge/Material_UI-18181B?style=for-the-badge&logo=mui&logoColor=007FFF)
 
 ### Tools & Infrastructure
@@ -63,6 +68,8 @@ work — it's about making them work well.
 - Performance and accessibility by design.
 - Clean code and consistent developer experience.
 - Production-oriented development.
+- Human accountability for AI-generated code.
+- Engineering quality over rapid code generation.
 
 ---
 
@@ -76,28 +83,50 @@ work — it's about making them work well.
 | Performance | Efficient and responsive experiences |
 | Developer Experience | Consistent development workflows |
 | Code Quality | Clean code, testing, and documentation |
+| AI-Assisted Development | Engineering workflows powered by AI |
+| AI Code Refactoring | Transforming AI-generated code into maintainable software |
+| Technical Debt Management | Reducing complexity and improving code quality |
 
 ---
 
-## 05 / What's Next
+## 05 / AI Code Refactoring & Optimization
 
-### RealWorld Applications
+Transforming AI-generated prototypes into reliable,
+maintainable, and production-ready software.
 
-A planned collection of real-world application
-implementations exploring modern web technologies,
-software architecture, and engineering best practices.
+### Areas of Focus
 
-The goal is to go beyond basic tutorials and focus on:
-
-- Scalable project architecture
-- Authentication and authorization
-- State management
-- API integration
-- Error handling
+- AI-generated code auditing
+- Vibe coding cleanup
+- Architectural refactoring
+- Technical debt reduction
+- Code duplication elimination
+- Component modularization
+- Performance optimization
+- Security and reliability improvements
 - Testing and documentation
-- Deployment workflows
+- Production readiness
 
-**Status:** Planned
+> AI accelerates development.
+> Engineering ensures quality.
+
+---
+
+## 06 / GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=by-ehsan&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=8B5CF6&text_color=8B949E&count_private=true" alt="GitHub Stats" />
+
+<br/>
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=by-ehsan&theme=transparent&hide_border=true&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=by-ehsan&theme=transparent&hide_border=true&title_color=A78BFA&text_color=8B949E&layout=compact" alt="Top Languages" />
+
+</div>
 
 ---
 
@@ -108,12 +137,3 @@ The goal is to go beyond basic tutorials and focus on:
 **by-ehsan**
 
 </div>
-
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=Crazynooi3&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Crazynooi3&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Crazynooi3&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
